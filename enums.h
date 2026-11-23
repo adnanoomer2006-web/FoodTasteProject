@@ -1,3 +1,11 @@
+/*
+Team Memebers: 
+1) Ahmed Haitham, 20256047
+2) Abdelrahman Wagih, 20256010
+3) Ali Emad, 20257017
+4) Kareem Mohamed, 20255048
+5) Adnan Omar, 20256018
+*/ 
 #ifndef ENUMS_H
 #define ENUMS_H
 #include <iostream>
