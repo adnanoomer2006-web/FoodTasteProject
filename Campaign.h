@@ -30,5 +30,4 @@ public:
 
     void displayCampaign() const;
 };
-
 #endif
