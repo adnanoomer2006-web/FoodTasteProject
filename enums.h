@@ -126,8 +126,10 @@ inline string statusToString(OrderStatus s)
 
 inline OrderStatus stringToStatus(const string& s)
 {
-    if (s == "DELIVERED") return OrderStatus::DELIVERED;
-    if (s == "CANCELLED") return OrderStatus::CANCELLED;
+    if (s == "DELIVERED") 
+        return OrderStatus::DELIVERED;
+    if (s == "CANCELLED") 
+        return OrderStatus::CANCELLED;
     return OrderStatus::PENDING;
 }
 
