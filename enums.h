@@ -99,15 +99,22 @@ inline string campaignTypeToString(CampaignType c)
 
 inline CampaignType stringToCampaignType(const string& s)
 {
-    if (s == "RAMADAN") return CampaignType::RAMADAN;
-    if (s == "EID") return CampaignType::EID;
-    if (s == "WEEKEND") return CampaignType::WEEKEND;
+    if (s == "RAMADAN") 
+        return CampaignType::RAMADAN;
+    if (s == "EID") 
+        return CampaignType::EID;
+    if (s == "WEEKEND") 
+        return CampaignType::WEEKEND;
     return CampaignType::NONE;
 }
 inline CampaignType intToCampaignType(int n)
 {
-    if (n == 2) return CampaignType::RAMADAN;
-    if (n == 3) return CampaignType::EID;
+    if (n == 2) 
+        return CampaignType::RAMADAN;
+    if (n == 3) 
+        return CampaignType::EID;
+    if (n == 4)
+        return CampaignType::WEEKEND;
     return CampaignType::NONE;
 }
 
