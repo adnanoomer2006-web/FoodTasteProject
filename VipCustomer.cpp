@@ -1,9 +1,11 @@
 /*
- * File:    VipCustomer.cpp
- * Project: HomeTasteSystem
- * Author:  Karim  (ID: ________)
- * Purpose: Implementation of VipCustomer: double points, cashback and customer upgrade.
- */
+Team Members:
+1) Ahmed Haitham, 20256047
+2) Abdelrahman Wagih, 20256010
+3) Ali Emad, 20257017
+4) Kareem Mohamed, 20255048
+5) Adnan Omar, 20256018
+*/
 
 #include "VipCustomer.h"
 
