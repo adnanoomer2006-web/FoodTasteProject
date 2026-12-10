@@ -1,35 +1,31 @@
 /*
-Team Members:
+Team Members: 
 1) Ahmed Haitham, 20256047
 2) Abdelrahman Wagih, 20256010
 3) Ali Emad, 20257017
 4) Kareem Mohamed, 20255048
 5) Adnan Omar, 20256018
 */
-
 #include "User.h"
 
-int User::totalUsers = 0;
-
-// Every constructor increments the counter and the destructor decrements it,
-// so totalUsers always equals the number of live users.
 User::User(int id, const string& name, const string& phone)
-    : id(id), name(name), phone(phone) {
-    totalUsers++;
-}
+    : id(id), name(name), phone(phone) {}
 
-// Copy constructor: also counts, because the copy is a new live object
-// (the controller deletes the original when it upgrades a customer).
 User::User(const User& other)
-    : id(other.id), name(other.name), phone(other.phone) {
-    totalUsers++;
-}
+    : id(other.id), name(other.name), phone(other.phone) {}
 
-User::~User() {
-    totalUsers--;
-}
+User::~User() {}
 
 int User::getId() const { return id; }
-const string& User::getName() const { return name; }
-const string& User::getPhone() const { return phone; }
-int User::getTotalUsers() { return totalUsers; }
+string User::getName() const { return name; }
+string User::getPhone() const { return phone; }
+
+void User::setName(const string& n) { name = n; }
+void User::setPhone(const string& p) { phone = p; }
+
+ostream& operator<<(ostream& os, const User& u) {
+    os << "[" << u.getType() << "] ID: " << u.id
+       << " | Name: " << u.name
+       << " | Phone: " << u.phone;
+    return os;
+}
