@@ -1,9 +1,11 @@
 /*
- * File:    Customer.h
- * Project: HomeTasteSystem
- * Author:  Karim  (ID: ________)
- * Purpose: Regular customer (level 2). Earns 1 loyalty point per 10 EGP spent.
- */
+Team Members:
+1) Ahmed Haitham, 20256047
+2) Abdelrahman Wagih, 20256010
+3) Ali Emad, 20257017
+4) Kareem Mohamed, 20255048
+5) Adnan Omar, 20256018
+*/
 
 #ifndef CUSTOMER_H
 #define CUSTOMER_H
